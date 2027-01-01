@@ -1,6 +1,6 @@
 {
   "repository": "fmcong/SmsForwarder",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "points": [
     {
       "date": "2026-11-02",
@@ -236,6 +236,10 @@
     },
     {
       "date": "2026-12-31",
+      "stars": 0
+    },
+    {
+      "date": "2027-01-01",
       "stars": 0
     }
   ]
